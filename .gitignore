@@ -1,0 +1,20 @@
+# Build artifacts
+bin/
+obj/
+*.o
+*.out
+
+# Test outputs
+output.bin
+output2.txt
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+*~
+
+# Personal notes
+CLAUDE.md
